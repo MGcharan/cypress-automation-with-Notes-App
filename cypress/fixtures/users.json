@@ -10,5 +10,22 @@
   "lockedUser": {
     "username": "locked_out_user",
     "password": "secret_sauce"
+  },
+  "praticeValidUser":{
+    "username":"practice",
+    "password":"SuperSecretPassword!"
+  },
+  "praticeInvalidUser":{
+    "username":"practices",
+    "password":"SuperSecretPassword"
+  },
+  "notesRegisterUser":{
+     "name": "Giri Test",
+    "email": "giricypress123@gmail.com",
+    "password": "Test@1234"
+  },
+  "notesLogin":{
+    "email": "giri@yopmail.com",
+    "password": "Test@1234"
   }
 }
